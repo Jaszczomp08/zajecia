@@ -1,0 +1,45 @@
+# Imię Nazwisko
+
+**Email:** 98989@student.up.poznan.pl
+**Telefon:** +48 123 456 789
+**Lokalizacja:** Poznań, Polska
+
+## Podsumowanie
+Super informatyk, 100% true
+
+## Doświadczenie zawodowe
+Tak, pracowałem.
+
+### NiceIt | Firma
+*Okres zatrudnienia (np. Styczeń 2020 - Obecnie)*
+
+- Było tam Nice i It
+
+
+### Informatyka i Inżynieria Danych | Przyrodniczy w poznaniu 
+*Rok ukończenia*
+
+- Specjalizacja
+- Średnia ocen
+- Istotne osiągnięcia akademickie
+
+## Umiejętności
+
+- **Techniczne:** Python, R, SQL, Git
+- **Miękkie:** Komunikacja, praca zespołowa, rozwiązywanie problemów
+- **Języki:** Polski (ojczysty), Angielski (B2)
+
+## Certyfikaty
+
+- Umiem Hiszpański na A1, po praktyce w Hiszpanii.
+
+## Projekty
+
+### Zajecia - projekt
+
+- Robimy tu takie coś
+
+## Zainteresowania
+
+- (nie)Programowanie
+- (nie)Analiza danych
